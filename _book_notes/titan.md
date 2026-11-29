@@ -12,6 +12,8 @@ toc:
   sidebar: left
 ---
 
+These notes draw from two books: Ron Chernow's *Titan: The Life of John D. Rockefeller, Sr.* and *The 38 Letters from J.D. Rockefeller to His Son*.
+
 # Rockefeller Operating Playbook
 
 1. **Learn the business through its numbers.** Rockefeller's apprenticeship in a commission house taught him to follow goods, invoices, cash, credit, and freight end to end. He treated accounting as a way to find operational weaknesses, not just record results. His early edge was knowing whether a transaction or refinery really made money when competitors often did not.
@@ -26,7 +28,15 @@ toc:
 
 6. **Recruit owners, not just employees.** Rockefeller absorbed capable rivals into Standard, often exchanging their businesses for shares. Flagler negotiated and organized; Archbold sold and fought; Rogers brought technical and deal-making ability. Shared equity and committees allowed the business to grow beyond Rockefeller's personal span of control.
 
+7. **Deeply believe in yourself and your ability to find a way.** When others saw the technical limitations of sulfurous Lima crude, Rockefeller believed science could overcome them and committed capital accordingly. Self-belief changes how you approach problems: instead of searching for reasons why something cannot be done, you search for ways to do it.
+
+   > Whenever you believe that “I can do it”, you will naturally come up with a “how to solve” method, and success is born once you successfully solve the problem.
+   >
+   > — Letter 9, *Faith is Gold*
+
 ---
+
+# Business History
 
 ## 1. Apprenticeship: Discipline Before Ambition (Chapters 1–4)
 
@@ -118,7 +128,141 @@ The family and succession story matters chiefly as a reminder that wealth and ow
 
 ---
 
-## Modern Parallels: Bezos, Musk & Tim Cook
+# Rockefeller's Personal Philosophy
+
+Selected passages from *The 38 Letters from J.D. Rockefeller to His Son*. Emphasis added; excerpts retain the wording of the translation, with page numbers and line breaks removed.
+
+## 1. Self-Belief and Personal Agency
+
+### Design Your Own Destiny
+
+> In the eyes of ordinary people, luck is always innate. As long as they find out someone has attained success or have been promoted, they will say casually, with contempt: “This man's luck is so good, it is luck that helped him!” Such a person can never have a peek into the truth that makes one successful: **everyone is a designer and architect of his own destiny.**
+
+— Letter 2, *Luck depends on planning*
+
+### Confidence as a Source of Ingenuity
+
+> Confidence produces the attitude of believing in “I can do it”, and the attitude of believing in “I can do it” can produce the abilities, skills, and energy. **Whenever you believe that “I can do it”, you will naturally come up with a “how to solve” method, and success is born once you successfully solve the problem.** This is the process of confidence displaying its might.
+
+— Letter 9, *Faith is Gold*
+
+## 2. Ambition and Commitment
+
+### Great Ambition, Daily Progress
+
+> A person must have goals or ambitions to live, otherwise, he is like a ship without a rudder, drifting forever, and will only reach the beach of disappointment, failure, and frustration. Mr. Ford’s ambition exceeds his height, and he wants to create a world where everyone can enjoy cars. This may seem unimaginable, but he succeeded.
+>
+> A great goal can enable you to exert all your strength, and there will be stimulation. Losing the excitement means that there is no strong force to push you forward. **I often remind myself to not make any small plans, because it cannot inspire the soul.**
+>
+> Of course, the opportunity to become great is not like the rapid decline of the Niagara Falls, but slowly one drop at a time. **The difference between greatness and close to greatness is the realization that if you expect greatness, you must work toward your goals every day.**
+
+— Letter 19, *Insist to be the First*
+
+### The Determination to Go All Out
+
+> **At the beginning of every new dream, the most important thing is the determination to pursue victory.**
+>
+> Look at those who fail, and you will find that **most people fail not because they make mistakes, but because they are not fully committed, and the same goes for companies.**
+>
+> John, do not forget Mr. Carnegie’s famous saying, “The end is just the beginning”, and of course, my three strategies.
+
+— Letter 29, *The ending is the beginning*
+
+## 3. Action and Operational Depth
+
+### Do Not Wait for Perfect Conditions
+
+> Many people make themselves into a passive person. They want to wait until all conditions are perfect, that is, when the time is right, before taking action. Life is an opportunity at any time, but there is almost nothing perfect. Those passive people have a mediocre life, precisely because they must wait for everything to be 100% profitable and perfectly safe before doing something.
+>
+> [...]
+>
+> We pursue perfection, but there is no absolute perfection in life, only near perfection. **If you wait until all conditions are perfect, you can only wait forever, and the opportunity will be given to others.** Those who must wait until everything has been prepared will never leave home.
+
+— Letter 4, *Do it now*
+
+### Actions Are the Evidence of Ability
+
+> There is never a shortage of people with ideas in our world, but there are very few people who know how to successfully implement a good idea, which is more valuable than thinking about a thousand of good ideas at home.
+>
+> **The real basis people use to judge your ability is not how much you have in your head, but your actions.** 
+
+— Letter 4, *Do it now*
+
+### God Is in the Details
+
+> To manage and use money, you must be willing to manage the numbers yourself, and not just simply talk about management and strategy. **God is shown in the details.**
+>
+> If you neglect these details, or detach from the details, and authorize this “miscellaneous task” to others to do, it is equivalent to neglecting at least half of your important business responsibility.
+>
+> The details should never hinder enthusiasm. To be successful you need to remember two things: one is tactics and the other is strategy.
+
+— Letter 6, *Mortgage for the Future*
+
+## 4. Strategic Thinking and Emotional Mastery
+
+### Find Opportunity in Disaster
+
+> **Visionary businessmen are always good at finding opportunities in every disaster,** and that’s how I did it. Before we started our journey of conquest, the oil industry was in chaos and there was no hope at all. Ninety percent of the refiners in Cleveland had been crushed by the increasingly fierce competition. If they did not sell the factory, they can only watch themselves go extinct. This was the best time to acquire an opponent.
+
+### Patience Is a Strategy
+
+> **Patience is not blind tolerance.** You need to calmly consider the situation and know whether your decision will deviate from or harm your goals. 
+>
+> In my eyes, patience does not mean swallowing anger, neither is it humbling. **Patience is a strategy, and it also trains your character.** What it nurtures is a competitive heart.
+>
+> **Only by being able to endure what people cannot bear, can you do what people cannot do.**
+
+— Letter 26, *Patience is the strategy*
+
+## 5. Resilience and Resourcefulness
+
+### Never Declare Spiritual Bankruptcy
+
+> Of course, failure has its lethal power, it can make people depressed, decadent, lose their fighting spirit and willpower. What matters is what you see failure as. 
+>
+> Son, **if you declare spiritual/mental bankruptcy, you will lose everything.** You need to know that the career path is like a wave. If you step on the wave, the merits will follow; and if you make a mistake, you will be trapped in the shallows and sorrow for the rest of your life.
+>
+> **Failure is a learning experience. You can either turn it into a tombstone or a steppingstone.**
+
+— Letter 7, *The most horrifying thing is Spiritual Bankruptcy*
+
+### Hope Comes from Believing There Are Alternatives
+
+> You have to be a hopeful person. No matter how bad the situation looks or how bad it actually is, please keep your eyes open to find the infinite hope in it – never give up searching, because hope will always exist.
+>
+> I believe that all leaders have the obligation to provide hope, not only for themselves, but also guide their employees onto a broad road. Think back to the time in your life when you felt the most hopeless. It might be because you felt that you had nowhere to go or believed that you had no other choice. You were trapped, abandoned, and could not find a way out.
+>
+> **There is only one way to overcome despair, and that is to continue to create possibilities to overcome obstacles. Simply put, hope comes from believing that there are alternatives.**
+
+— Letter 34, *Always think strategically*
+
+## 6. Leadership and Human Psychology
+
+### Trust, Respect, and Shared Purpose
+
+> You need to unreservedly state your purpose to your subordinates – your personal intentions, motives and inner strategic plans. For everyone who needs to understand what I want to achieve, I will explain my purpose to them. In every meeting, report or at the beginning of the matter, I will first express my motivation, thoughts, and expectations.
+>
+> The benefits of this will surprise you. It not only enables your subordinates to know your purpose and brings them the right direction to move forward, but most importantly, when you have the courage to be honest about your purpose, you will gain emotional loyalty. Know that loyalty is the beginning of willingness to serve.
+>
+> **Outstanding leaders are good at using two invisible forces: trust and respect.** When you honestly stated your purpose, you also deliver this message: “Because I have enough trust in you, I am willing to confess to you.” It will open the door for people to trust you, and what you embrace is not only the ability of your subordinates, but also the priceless loyalty from them – the loyalty that must be gathered to help you. Trusting others and making others trust myself are the important reasons for my achievements in life.
+
+— Letter 31, *Be Teleological*
+
+### The Power of Listening
+
+> **The biggest challenge for leaders is how to create an environment in which people feel that being open is more comfortable than hiding the truth.**
+>
+> Proactively invite others to state their thoughts and encourage them to speak out with words such as “Say a little more” or “I really want to hear your opinion.” **Contrary to what most people believe, in a dialogue, the listener is the one who has the power, not the declarant.**
+>
+> You will get these benefits: You will have a more thorough understanding of the underlying issues as compared to behind that of offensive or angry language. You can get more information, and this information can change your assumptions about the ins and outs of the entire event. You will have more time to organize your thoughts.
+>
+> The presenter will feel that you value their point of view. The most exciting thing is that when you listen attentively, the original presenter will be more willing to listen to your opinions.
+
+— Letter 32, *Avoid Blaming and giving excuses*
+
+---
+
+# Modern Parallels: Bezos, Musk & Tim Cook
 
 **Jeff Bezos — Compounding infrastructure advantages.** Amazon used growing volume to lower costs, reinvest in infrastructure, and improve its offering, creating a self-reinforcing advantage. Like Rockefeller, Bezos prioritized long-term market position over short-term profits.
 
