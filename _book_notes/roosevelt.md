@@ -258,14 +258,13 @@ He had lived several lifetimes within one: naturalist, historian, author, ranche
 
 ---
 
-
-# V. Roosevelt in His Own Words
+# IV. Roosevelt in His Own Words
 
 ## 1. On Daring Greatly (1910)
 
-> "It is not the critic who counts; not the man who points out how the strong man stumbles, or where the doer of deeds could have done them better.
+> It is not the critic who counts; not the man who points out how the strong man stumbles, or where the doer of deeds could have done them better.
 >
-> The credit belongs to the man who is actually in the arena, whose face is marred by dust and sweat and blood; who strives valiantly; who errs, and comes short again and again, because there is no effort without error and shortcoming; but who does actually strive to do the deeds; who knows the great enthusiasms, the great devotions; who spends himself in a worthy cause; who at the best knows in the end the triumph of high achievement, and who at the worst, if he fails, at least fails while daring greatly, so that his place shall never be with those cold and timid souls who know neither victory nor defeat."
+> The credit belongs to the man who is actually in the arena, whose face is marred by dust and sweat and blood; who strives valiantly; who errs, and comes short again and again, because there is no effort without error and shortcoming; but who does actually strive to do the deeds; who knows the great enthusiasms, the great devotions; who spends himself in a worthy cause; who at the best knows in the end the triumph of high achievement, and who at the worst, if he fails, at least fails while daring greatly, so that his place shall never be with those cold and timid souls who know neither victory nor defeat.
 
 — *Citizenship in a Republic*, Sorbonne, 1910. *Colonel Roosevelt*, Ch. 2.
 
@@ -273,7 +272,7 @@ His defining philosophy: attempting great things matters more than avoiding fail
 
 ## 2. On Action (1902)
 
-> "Get action; do things; be sane. Don't fritter away your time.… Be somebody; get action."
+> Get action; do things; be sane. Don't fritter away your time.… Be somebody; get action.
 
 — *Theodore Rex*, Ch. 7.
 
@@ -281,7 +280,7 @@ His impatience with idleness and instinct to translate thought into action.
 
 ## 3. On Meaningful Work (1903)
 
-> "The best prize that life offers is the chance to work hard at work worth doing."
+> The best prize that life offers is the chance to work hard at work worth doing.
 
 — Syracuse speech, 1903.
 
@@ -289,31 +288,47 @@ For Roosevelt, meaningful work was its own reward.
 
 ## 4. On the Strenuous Life (1899)
 
-> "Far better it is to dare mighty things, to win glorious triumphs, even though checkered by failure, than to take rank with those poor spirits who neither enjoy much nor suffer much."
+> I wish to preach, not the doctrine of ignoble ease, but the doctrine of the strenuous life, the life of toil and effort, of labor and strife; to preach that highest form of success which comes, not to the man who desires mere easy peace, but to the man who does not shrink from danger, from hardship, or from bitter toil, and who out of these wins the splendid ultimate triumph.
 
 — *The Strenuous Life*, 1899.
 
-His preference for ambition, adventure, and effort over comfortable mediocrity.
+Roosevelt saw difficulty not merely as the price of achievement, but as an essential ingredient of a fulfilling life.
 
-## 5. On Real Responsibility (1900)
+## 5. On Ambition and the Courage to Fail (1899)
 
-> "I am a comparatively young man yet and I like to work. I do not like to be a figurehead."
+> Far better it is to dare mighty things, to win glorious triumphs, even though checkered by failure, than to take rank with those poor spirits who neither enjoy much nor suffer much, because they live in the gray twilight that knows not victory nor defeat.
+
+— *The Strenuous Life*, 1899.
+
+He considered the refusal to attempt great things a greater tragedy than failure itself.
+
+## 6. On the Inspirational Power of Greatness (1912)
+
+> There are supreme moments in which intensity and not duration is the all-important element. History which is not professedly utilitarian, history which is didactic only as great poetry is unconsciously didactic, may yet possess that highest form of usefulness, the power to thrill the souls of men with stories of strength and craft and daring, and to lift them out of their common selves to the heights of high endeavor.
+
+— *History as Literature*, 1912.
+
+For Roosevelt, history was more than an accumulation of facts. The lives of exceptional people could enlarge our conception of what is possible and inspire us to undertake great things ourselves.
+
+## 7. On Real Responsibility (1900)
+
+> I am a comparatively young man yet and I like to work. I do not like to be a figurehead.
 
 — *The Rise of Theodore Roosevelt*, Ch. 28.
 
 Explaining his reluctance to become vice president: he wanted the power to accomplish things, not ceremonial prestige.
 
-## 6. On Strength and Restraint (1902)
+## 8. On Strength and Restraint (1902)
 
-> "If a man continually blusters, if he lacks civility, a big stick will not save him from trouble; but neither will speaking softly avail, if back of the softness there does not lie strength, power."
+> If a man continually blusters, if he lacks civility, a big stick will not save him from trouble; but neither will speaking softly avail, if back of the softness there does not lie strength, power.
 
 — *Theodore Rex*, Ch. 13.
 
 His philosophy of leadership and diplomacy: cultivate genuine strength without needless aggression.
 
-## 7. On Wealth and Public Responsibility (1910)
+## 9. On Wealth and Public Responsibility (1910)
 
-> "The true friend of property, the true conservative, is he who insists that property shall be the servant and not the master of the commonwealth; who insists that the creature of man's making shall be the servant and not the master of the man who made it."
+> The true friend of property, the true conservative, is he who insists that property shall be the servant and not the master of the commonwealth; who insists that the creature of man's making shall be the servant and not the master of the man who made it.
 
 — *The New Nationalism*, 1910. *Colonel Roosevelt*, Ch. 5.
 
