@@ -12,48 +12,187 @@ toc:
   sidebar: left
 ---
 
+Notes from Walter Isaacson's *Steve Jobs* (2011) and *Make Something Wonderful: Steve Jobs in His Own Words* (2023), combining his biography with his personal philosophy through speeches, interviews, and correspondence.
+
+## Steve Jobs's Philosophy
+
+### The world is malleable
+
+> Life can be much broader once you discover one simple fact—and that is: everything around you that you call life was made up by people that were no smarter than you.
+>
+> And you can change it.
+>
+> You can influence it.
+>
+> You can build your own things that other people can use.
+>
+> And the minute you can understand that you can poke life, and if you push in, then something will pop out the other side; that you can change it, you can mold it—that’s maybe the most important thing: to shake off this erroneous notion that life is there, and you’re just going to live in it versus embrace it, change it, improve it, make your mark upon it.
+>
+> I think that’s very important, and however you learn that, once you learn it, you’ll want to change life and make it better. Because it’s kind of messed up in a lot of ways.
+>
+> Once you learn that, you’ll never be the same again.
+>
+> — Steve Jobs, 1994
+
+### Why build great products?
+
+> There’s lots of ways to be, as a person. And some people express their deep appreciation in different ways. But one of the ways that I believe people express their appreciation to the rest of humanity is to make something wonderful and put it out there.
+>
+> And you never meet the people. You never shake their hands. You never hear their story or tell yours. But somehow, in the act of making something with a great deal of care and love, something’s transmitted there. And it’s a way of expressing to the rest of our species our deep appreciation. So we need to be true to who we are and remember what’s really important to us.
+>
+> — Steve Jobs, 2007
+
+### Remembering that you will die
+
+> Remembering that I’ll be dead soon is the most important tool I’ve ever encountered to help me make the big choices in life.
+>
+> Because almost everything—all external expectations, all pride, all fear of embarrassment or failure—these things just fall away in the face of death, leaving only what is truly important. Remembering that you are going to die is the best way I know to avoid the trap of thinking you have something to lose. You are already naked. There is no reason not to follow your heart.
+>
+> — Stanford commencement address, 2005
+
+### The journey is the reward
+
+> The journey is the reward. People think that you’ve made it when you’ve gotten to the end of the rainbow and got the pot of gold. But they’re wrong. The reward is in the crossing the rainbow. That’s easy for me to say—I got the pot of gold (literally). But if you get to the pot of gold, you already know that that’s not the reward, and you go looking for another rainbow to cross.
+>
+> Think of your life as a rainbow arcing across the horizon of this world. You appear, have a chance to blaze in the sky, then you disappear.
+>
+> [...]
+>
+> For me it’s the opposite: to know my arc will fall makes me want to blaze while I am in the sky. Not for others, but for myself, for the trail I know I am leaving.
+>
+> — *Make Something Wonderful*, notes on creativity and life
+
+### Gratitude toward humanity
+
+> I grow little of the food I eat, and of the little I do grow I did not breed or perfect the seeds.
+>
+> I do not make any of my own clothing.
+>
+> I speak a language I did not invent or refine.
+>
+> I did not discover the mathematics I use.
+>
+> I am protected by freedoms and laws I did not conceive of or legislate, and do not enforce or adjudicate.
+>
+> I am moved by music I did not create myself.
+>
+> When I needed medical attention, I was helpless to help myself survive.
+>
+> I did not invent the transistor, the microprocessor, object oriented programming, or most of the technology I work with.
+>
+> I love and admire my species, living and dead, and am totally dependent on them for my life and well being.
+>
+> — Private email to himself, September 2, 2010
+
+---
+
 ## What Made Steve Jobs Special
 
 Jobs combined exceptional product taste, obsessive perfectionism, ruthless focus, and an extraordinary ability to attract and inspire world-class talent and sell his vision to the world.
 
 ### 1. At the intersection of technology and liberal arts
+
 - **His genius was synthesis.** Deeply immersed in technology but equally influenced by design, music, calligraphy, Zen Buddhism, and the humanities. He recognized how existing technologies could be combined into revolutionary products: Xerox PARC's GUI → Macintosh; digital music → iPod; multi-touch → iPhone.
+
+> Be a creative person. Creativity equals connecting previously unrelated experiences and insights that others don’t see.
+>
+> You have to have them to connect them. Creative people feel guilty that they are simply relaying what they “see.” How do you get a more diverse set of experiences? Not by traveling the same path as everyone else …
+>
+> [...]
+>
+> So to be a creative person, you need to “feed” or “invest” in yourself by exploring uncharted paths that are outside the realm of your past experience. Seek out new dimensions of yourself—especially those that carry a romantic scent.
+>
+> But one has no way of knowing which of these paths will lead anywhere in advance. That’s the wonderful thing about it, in a way. The only thing one can do is to believe that some of what you follow with your heart will indeed come back to make your life much richer. And it will. And you will gain an ever firmer trust in your instincts and intuition.
+>
+> — *Make Something Wonderful*, notes on creativity and life
+
 - **Extraordinary product taste:** An intuitive understanding of what feels beautiful, simple, and natural, often before customers could articulate what they wanted.
 - **Start with the ideal experience, work backward to the technology.** Challenge the assumptions of existing products rather than incrementally improving them. Aim to make the old way feel obsolete.
 - **Simplicity through obsessive attention to detail:** Relentlessly eliminate complexity while perfecting typography, materials, interfaces, packaging, and even invisible components. His father taught him to make the back of a cabinet as beautiful as the front.
 - **Impute:** People infer the quality of what they can't see from what they can. Every touchpoint should communicate excellence.
-- **Cannibalize yourself before competitors do.** Jobs pursued the iPhone knowing it could replace the iPod. Create the best next product rather than protect existing revenue.
 
 ### 2. An extraordinary ability to bend reality
+
 - **Reality distortion field:** A combination of charisma, absolute conviction, indomitable will, and willingness to challenge or bend facts and assumptions to fit his vision.
 - Convinced engineers that seemingly impossible goals were achievable, repeatedly pushing teams beyond what they believed they could accomplish.
 - **Make people believe they're doing the best work of their lives.** He framed building products as making a "dent in the universe," inspiring extraordinary commitment and intensity.
 - **Binary worldview:** Products and people were often either brilliant or terrible. This produced clarity and urgency, but also volatility and distorted judgment.
 - **Failure mode:** Conviction could become detachment from reality, as NeXT's expensive, delayed, commercially unsuccessful computers demonstrated.
 
+**On not being afraid to fail:**
+
+> Oh, of course. That was a very painful time, but you just march forward, and you try to learn from it. One of the things I always tried to coach myself on was not being afraid to fail. When you have something that doesn’t work out, a lot of times, people’s reaction is to get very protective about never wanting to fall on their face again. I think that’s a big mistake, because you never achieve what you want without falling on your face a few times in the process of getting there. I’ve tried to not be afraid to fail, and, matter of fact, I’ve failed quite a bit since leaving Apple.
+>
+> — Interview with Terry Gross, 1996
+
 ### 3. Uncompromising perfectionism and ruthless focus
+
 - **An obsessive intolerance for mediocrity.** Jobs repeatedly rejected prototypes and demanded fundamentally better solutions rather than accepting conventional trade-offs.
 - **Deep engagement with the actual product.** Personally reviewed designs, interfaces, and prototypes, caring intensely about what customers would experience.
+
+> I don’t think my taste in aesthetics is that much different than a lot of other people’s. The difference is that I just get to be really stubborn about making things as good as we all know they can be. That’s the only difference.
+>
+> Well, things get more refined as you make mistakes. I’ve had a chance to make a lot of mistakes. Your aesthetics get better as you make mistakes. But the real big thing is: if you’re going to make something, it doesn’t take any more energy—and rarely does it take more money—to make it really great. All it takes is a little more time. Not that much more. And a willingness to do so, a willingness to persevere until it’s really great.
+>
+> — Interview with Michael Moritz, 1984
+
 - **Focus means saying no to almost everything, including great ideas.** Returning to Apple, he reduced dozens of products to four, concentrating resources on a handful of priorities.
 - **Concentrate exceptional talent on a few important problems.** Small, highly collaborative teams with extraordinary standards could outperform much larger organizations.
 - **Make product quality the ultimate decision-making authority.** Jobs arbitrated trade-offs across design, engineering, and business, protecting the integrity of the experience rather than allowing organizational compromises to accumulate.
+- **Cannibalize yourself before competitors do.** Jobs pursued the iPhone knowing it could replace the iPod. Create the best next product rather than protect existing revenue.
 - **Failure mode:** Perfectionism without prioritization becomes overengineering, as NeXT demonstrated.
 
 ### 4. An exceptional judge and magnet for talent
+
 - **A players attract A players; B players attract C players.** Jobs believed talent density compounded and personally invested enormous energy in recruiting exceptional people.
+
+> You’d better have great people, or you won’t get your product to market as fast as possible. Or you might get a product to market really fast, but it will be really clunky and nobody will buy it. There are no shortcuts around quality, and quality starts with people. Maybe shortcuts exist, but I’m not smart enough to have ever found any.
+>
+> I spend 20 percent of my time recruiting, even now. I spend a day a week helping people recruit. It’s one of the most important things you can do.
+>
+> — Interview for *In the Company of Giants*, 1990s
+
+**On identifying exceptional talent:**
+
+> There are people who look so good on paper and talk such a good story but have no results behind them. They can’t point to breakthroughs or successful products that they shipped and played an integral part in. Ultimately the results should lead you to the people. As a matter of fact, that’s how I find great people. I look at great results and I find out who was responsible for them.
+>
+> — Interview for *In the Company of Giants*, 1990s
+
 - **Recruit people who complement you.** His greatest collaborators brought capabilities he lacked: Wozniak (engineering), Jony Ive (design), Tim Cook (operations), Lasseter and Catmull (creative leadership).
-- **Give exceptional people an extraordinary mission.** His charisma and ambition attracted talent who wanted to accomplish something historically significant.
 - **Small teams, direct collaboration, minimal bureaucracy.** Product excellence required designers and engineers working closely rather than operating in isolated functions.
 - As he matured, he became better at giving trusted collaborators autonomy while maintaining extraordinarily high standards.
+
+**On intellectual authority and organizational hierarchy:**
+
+> The first one was a real belief that there wasn’t a hierarchy of ideas that mapped onto the hierarchy of the organization. In other words, great ideas could come from anywhere and that we better sort of treat people in a much more egalitarian sense, in terms of where the ideas came from.
+>
+> And Apple was a very bottoms-up company when it came to a lot of its great ideas. And we hired truly great people and gave them the room to do great work. A lot of companies—I know it sounds crazy—but a lot of companies don’t do that. They hire people to tell them what to do. We hired people to tell us what to do. We figured we’re paying them all this money, their job is to figure out what to do and tell us. And that led to a very different corporate culture, and one that’s really much more collegial than hierarchical.
+>
+> — Interview with Terry Gross, 1996
+
+- **Give exceptional people an extraordinary mission.** His charisma and ambition attracted talent who wanted to accomplish something historically significant.
+
+> Well, I think that—ultimately, it’s the work that motivates people. I sometimes wish it were me, but it’s not. It’s the work. My job is to make sure the work is as good as it should be and to get people to stretch beyond their best. But it’s ultimately the work that motivates people. That’s what binds them together.
+>
+> [...]
+>
+> In the end, it’s the environment you create, the coworkers, and the work that binds. The Macintosh team, if you talk to most of them—a dozen years since we shipped the product—most will still say that working on the Mac was the most meaningful experience of their lives. If we’d never shipped a product they wouldn’t say that. If the product hadn’t been so good they wouldn’t say that. The Macintosh experience wasn’t just about going to camp with a bunch of fun people. It wasn’t just a motivational speaker. It was the product that everybody put their heart and soul into, and it was the product that expressed their deep appreciation, somehow, for the world to see.
+>
+> So, in the end, it’s the work that binds. That’s why it’s so important to pick very important things to do because it’s very hard to get people motivated to make a breakfast cereal. It takes something that’s worth doing.
+>
+> — Interview for *In the Company of Giants*, 1990s
+
 - **Failure mode:** His cruelty and public humiliation damaged people and relationships; high standards did not require abusive behavior.
 
 ### 5. A master of storytelling and persuasion
+
 - **Sell the meaning, not the specifications.** Jobs distilled complex technology into a few simple, emotionally compelling benefits.
 - **Sell a worldview:** Apple stood for creativity, individuality, and rebellion against conformity, epitomized by "Think Different."
 - **Product launches as cultural events:** Iconic advertising, orchestrated press coverage, dramatic demonstrations, and memorable narratives made releases feel historically significant.
 - **Persuasion extended beyond customers.** He negotiated with powerful partners to reshape industries, from animated-film distribution to digital music.
 
 ### 6. A visionary who learned to become an operator
+
 - **Young Jobs:** Extraordinary vision and product intuition, but impulsive and frequently ineffective at managing organizational complexity.
 - **NeXT:** Unconstrained perfectionism and excessive control produced commercial failure.
 - **Pixar:** Learned to empower exceptional creative leaders while focusing on strategy, financing, and negotiations.
@@ -73,6 +212,7 @@ Jobs combined exceptional product taste, obsessive perfectionism, ruthless focus
   - The contradiction appeared in his own life when he initially denied paternity of his daughter Lisa, born to Chrisann Brennan in 1978.
 - His father was a skilled mechanic who taught him craftsmanship and attention to invisible details.
 - Growing up in Silicon Valley immersed him in electronics and engineering. He met Steve Wozniak, a brilliant but shy engineer who shared his love of technology and pranks.
+- Building electronic devices from Heathkits gave him the confidence that seemingly incomprehensible technological objects could be understood and built by ordinary people.
 - At Reed College, Jobs immersed himself in calligraphy, literature, LSD, Eastern spirituality, and counterculture. Dropped out but continued auditing classes.
 - Traveled to India seeking spiritual enlightenment and developed a lasting interest in Zen Buddhism.
 - Worked at Atari, where he learned about elegant engineering and compelling experiences built from relatively simple technology.
@@ -114,7 +254,7 @@ Jobs combined exceptional product taste, obsessive perfectionism, ruthless focus
 - Without effective counterweights, indulged his obsessions with beautiful custom hardware, proprietary systems, and uncompromising design.
 - Products shipped late, at far higher prices than originally envisioned, and failed commercially.
 - NeXT abandoned hardware to focus on its advanced operating system.
-- Apple acquired NeXT in 1996, providing the foundation for Mac OS X and bringing Jobs back.
+- Apple agreed to acquire NeXT in 1996, providing the foundation for Mac OS X and bringing Jobs back.
 
 **What matters:** NeXT exposed the destructive side of Jobs's strengths. Perfectionism without prioritization, customer sensitivity, and economic discipline leads to beautiful products nobody buys.
 
@@ -154,7 +294,6 @@ Jobs combined exceptional product taste, obsessive perfectionism, ruthless focus
 - Designed stores around discovery, education, service, and brand identity.
 
 **What matters:** The product experience doesn't end with the device. Distribution, service, and customer relationships can become powerful sources of differentiation.
-
 
 ### 8. iPod & iTunes (2001–2006) — Reinventing Music
 

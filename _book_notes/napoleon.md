@@ -1,8 +1,8 @@
 ---
 layout: post
-title: Napoleon — His Life and Mind
+title: Napoleon
 date: 2026-11-08
-description: Andrew Roberts & J. Christopher Herold
+description: Andrew Roberts
 img: assets/books/napoleon.jpg
 importance: 2
 category: biography

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Titan
+title: John D. Rockefeller
 date: 2026-10-30
 description: Ron Chernow
 img: assets/books/titan.jpg
